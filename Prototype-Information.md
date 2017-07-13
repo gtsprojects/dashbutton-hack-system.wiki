@@ -1,0 +1,33 @@
+##1. Aufgabenstellung:
+
+In einem Gespräch mit Frau Bihn ausgemacht, soll der Prototyp folgende Funktion
+erfüllen können.
+
+Der Prototype soll das ARP-Signal des Dash-Bottons abfangen können und anschließend
+irgendeine Art von Ausgabe erzeugen.
+Dafür haben wir einen Dash-Button und einen Raspberry-Pi, sowie ein Netzteil, ein WLAN-Stick und eine Micro-SD Karte von Frau Bihn erhalten.
+Der Raspberry-Pi soll hierbei das ARP-Signal des Dash-Buttons abfangen und anschließen soll ein Python-Script eine beliebige Ausgabe in einem Google Spreadsheet erzeugen.
+
+##2. Ausführung:
+
+#2.1 Dash-Button einrichten
+
+Damit wir den Dash-Button verwenden und das ARP-Signal auch abfangen können müssen wir ihn
+mit dem Selben Netzwerk wie den Raspberry-Pi Verbinden.
+Dafür mussten wir die Amazon-App für ein Smartphone herunterladen, Smartphone und 
+Dash-Button mit Bluethouth Verbinden und Informationen wie Amazon-Acount, WLAN-Daten 
+und was der Dash-Button bestelles soll angeben, wobei wir in unserem Projekt die Bestellfunktion einfach ignorieren, indem wir kein Produkt auswählen.
+
+#2.2 Raspberry-Pi einrichten
+
+Um den Raspberry-Pi verwenden zu können haben wir das Betriebssystem Resbian auf ihm Installiert und grundliegende Einstellungen vorgenommen, wie eine WLAN Verbinung aufbauen, ein Passwort festlegen und den Rometezugriff freigeben.
+Des Weiteren haben wir Scapy(ein maniulations Tool für Netzwerke) installiert, um das ARP-Signal abfangen zu können und die Google-Python-Client-API, um über ein Python-Script auf das Google Spreadsheet zugreiffen zu können.
+
+#2.3 Python-Script
+
+Nachdem wir alles eingerichtet haben und somit den größten Teil der Arbeit erledigt haben
+konnten wir mit dem Programmieren anfangen.
+Der erste Schritt war, dass wir ein Programm geschrieben haben, um die MAC-Adressen des Dash-Buttons herrauszufinden.
+Im nächsten Schritt haben wir dann eine Abfrage erstellt, die Überprüft oder die MAC-Adresse
+eines ARP-Signals mit der des Dash-Button  übereinstimmt und wenn es so ist wird in der Spalte A
+der Google Spreadsheets die Zeichen folge "hi" hinzgefügt.
