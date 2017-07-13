@@ -1,6 +1,6 @@
 # Raspberry-Pi
 
-Der Raspberry Pi ist ein kleiner Computer der auf einer Platine funktioniert. Das Betriebssystem ist Raspbian, einer Linux-Distribution auf Basis von Debian. Der Minicomputer ist ca. so groß wie eine Kreditkarte. Auf der Platine ist eine SD-Kartenfach als Speicher. Es gibt mehrere Schnittstellen, darunter sind HDMI, USB 2.0, Audioausgang und bei manchen auch eine Ethernet Schnittstelle. Wir nutzen für unser Projekt einen Raspberry Pi 2. 
+Der Raspberry Pi ist ein kleiner Computer der auf einer Platine funktioniert. Das Betriebssystem ist Raspbian, eine Linux-Distribution auf Basis von Debian. Der Minicomputer ist ca. so groß wie eine Kreditkarte. Auf der Platine ist eine SD-Kartenfach als Speicher. Es gibt mehrere Schnittstellen, darunter sind HDMI, USB 2.0, Audioausgang und bei manchen auch eine Ethernet Schnittstelle. Wir nutzen für unser Projekt einen Raspberry Pi 2. 
 Wichtige Eckdaten des Pi 2 sind:
 
 * CPU: ARM Cortex-A7
