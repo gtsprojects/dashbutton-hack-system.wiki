@@ -1,3 +1,18 @@
+# Raspberry-Pi
+
+Der Raspberry Pi ist ein kleiner Computer der auf einer Platine funktioniert. Das Betriebssystem ist Raspbian, einer Linux-Distribution auf Basis von Debian. Der Minicomputer ist ca. so groß wie eine Kreditkarte. Auf der Platine ist eine SD-Kartenfach als Speicher. Es gibt mehrere Schnittstellen, darunter sind HDMI, USB 2.0, Audioausgang und bei manchen auch eine Ethernet Schnittstelle. Wir nutzen für unser Projekt einen Raspberry Pi 2. 
+Wichtige Eckdaten des Pi 2 sind:
+CPU: ARM Cortex-A7
+GPU: Broadcom Dual Core VideoCore IV
+1024MB Arbeitsspeicher
+MicroSD-Kartenleser
+4 USB-2.0-Anschlüsse
+In unserem Projekt nutzen wir den Raspberry um ein Netzwerk zwischen dem Dashbutton und dem Googlespreadsheet aufzubauen. [Mehr Informationen](https://de.wikipedia.org/wiki/Raspberry_Pi)
+
+# Google-Spreadsheet
+
+Googlespreadsheet ist ein Tool von Google, welches Excel ähnelt. Es lassen sich Tabellen, Grafiken und mehr erstellen. In unserem Projekt nutzen wir es vorerst für den Prototyp, um damit das Signal was vom Dashbutton kommt darzustellen. Beispielsweise erscheint ein „hi“ im Spreadsheet wenn wir auf den Knopf drücken. 
+
 # Raspbian
 
 Raspbian ist ein auf Debian basierendes Betriebssystem für den Raspberry-Pi, das über eine
