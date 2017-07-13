@@ -29,6 +29,6 @@ Scapy ist ein, von Philippe Biondi in Python geschribenes, Packet manupulations 
 
 # Amazon Dash-Button
 
-Der Amazon Bash-Botton ist wie der Name sagt ein knopf von Amazon, den man so einrichten
-kann, das er etwas bestellt wenn man ihn drückt.
+Der Amazon Bash-Botton ist wie der Name sagt ein Knopf von Amazon, den man so einrichten
+kann, dass er etwas bestellt wenn man ihn drückt.
 [Mehr Informationen](https://www.amazon.de/Amazon-JK29LP-Ariel-Dash-Button/dp/B01I29J290)
