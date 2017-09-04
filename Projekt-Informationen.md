@@ -4,7 +4,7 @@ Das Ziel unseres Projekts ist es ein Bewertungssystem mit Hilfe eines
 Raspberry-Pi und drei Amazon Dash-Buttons einzurichten.
 
 Die Grundidee dabei ist, mit den drei Dash-Buttons die drei Bewertungseinheiten
-"Gut", "Mittelmäßig" und "Schlecht" darstellen.
+"Gut", "Mittelmäßig" und "Schlecht" darstellt.
 Der Raspberry-Pi hat die Aufgabe auf die Betätigung der Dash-Buttons
 zu reagieren und dies als Zahlenwerte zu speichern, die dann auf einer Webseite
 als Statistik dargestellt werden.
