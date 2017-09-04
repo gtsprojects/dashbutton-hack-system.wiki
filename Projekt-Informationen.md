@@ -6,8 +6,8 @@ Raspberry-Pi und drei Amazon Dash-Buttons einzurichten.
 Die Grundidee dabei ist, mit den Dash-Buttons die drei Bewertungseinheiten
 "Gut", "Mittelmäßig" und "Schlecht" darzustellen.
 Der Raspberry-Pi hat die Aufgabe auf die Betätigung der Dash-Buttons
-zu reagieren und dies als Zahlenwerte zu speichern, die dann auf einer Webseite
-als Statistik dargestellt werden.
+zu reagieren und dies als Zahlenwerte zu speichern.
+Das ganze wird dann auf einer Webseite als Statistik dargestellt.
 
 Hier für ist geplant, dass der Raspberry-Pi über ein eigenes WLAN-Netzwerk verfügen soll,
 mit dem die drei Dash-Buttons verbunden sind.
