@@ -11,7 +11,7 @@ Das ganze wird dann auf einer Webseite als Statistik dargestellt.
 
 Hier für ist geplant, dass der Raspberry-Pi über ein eigenes WLAN-Netzwerk verfügen soll,
 mit dem die drei Dash-Buttons verbunden sind.
-Der Netzwerkverkehr wird dann von Raspberry-Pi mithilfe eines Python Scripts überwacht,
-um so festzustellen welcher Dash-Button gedrück wurde.
+Der Netzwerkverkehr wird dann vom Raspberry-Pi mithilfe eines Python Scripts überwacht,
+um festzustellen welcher Dash-Button gedrück wurde.
 Die Bewertungen werden dann gespeichert und auf einer Webseite als Statistik dargestellt.
 Es sollte möglich sein, dass sich jeder mit dem WLAN des Raspberry verbindet und so die Statistiken abfragen kann.  
