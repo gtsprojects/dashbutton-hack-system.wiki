@@ -1,0 +1,17 @@
+# Was ist das Ziel unseres Projekts?
+
+Das Ziel unseres Projekts ist es ein Bewertungssystem mit Hilfe eines
+Raspberry-Pi und drei Amazon Dash-Buttons einzurichten.
+
+Die Grundidee ist, dass die drei Dash-Buttons die drei Bewertungs einheiten
+"Gut", "Mittelmäßig" und "Schlecht" darstellen.
+Der Raspberry-Pi hat die Aufgabe auf die Betätigung der Dash-Buttons
+zu reagieren und dies als Zahlenwerte zu speichern, die dann auf einer Webseite
+als Statistik dargestellt werden.
+
+Hier für ist geplant, dass der Raspberry-Pi über eigenes WLAN-Netzwerk verfügen soll,
+mit dem die drei Dash-Buttons verbunden sind.
+Der Netzwerkverkehrt wird dann von Raspberry-Pi mithilfe eines Python-scripts überwacht,
+um so festzustellen welcher Dash-Button gedrück wurde.
+Die Bewertungen werden dann gespeichert und auf einer Webseite als Statistik dargestellt.
+Es soll sich jeder mit dem WLAN des Raspberry verbinden können und so die Statistik abfragen können. 
