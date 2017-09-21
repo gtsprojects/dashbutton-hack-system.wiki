@@ -12,7 +12,6 @@
 
 **Soon**
 
-* 1.
 * 1.1 Projekte an der GTS
 * 1.2 GTS-Offenbach
 * 1.3 KfW-Bankengruppe
