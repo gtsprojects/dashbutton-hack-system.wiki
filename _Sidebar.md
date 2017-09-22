@@ -15,7 +15,6 @@
 * 1 Start Seite
 * 1.1 Projekte an der GTS
 * 1.2 GTS-Offenbach
-* 1.3 KfW-Bankengruppe
 * 2 Projekt
 * 2.1 Prototype 1 
 * 2.1.1 Ziel
