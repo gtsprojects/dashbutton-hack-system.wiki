@@ -6,5 +6,10 @@ nicht eindeutig bekannt ist.
 Daher wird bei einer Broadcast Übertagung das Datenpaket an alle Teilnehmer im Netzwerk versendet,
 im gegensatz zum Unicas, wo das Ziel klar definiert ist und das Datenpakte auch nur an den Zielempfänger gesendet wird.
 
-![Broadcast](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Broadcast.svg/100px-Broadcast.svg.png)
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Unicast.svg/100px-Unicast.svg.png)
+![Bild]()
+
+Zum Beispiel
+
+Links:  Unicast   Sender sendet an Empfänger
+
+Rechts: Broadcast Sender sendet an alle
