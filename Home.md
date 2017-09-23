@@ -1,6 +1,6 @@
 # 2.1 Prototype 1
 
-## 1. Aufgabenstellung:
+## Aufgabenstellung:
 
 In einem Gespräch mit Frau Bihn ausgemacht, soll der Prototyp folgende Funktion
 erfüllen können.
@@ -10,9 +10,9 @@ irgendeine Art von Ausgabe erzeugen.
 Dafür haben wir einen Dash-Button und einen Raspberry-Pi, sowie ein Netzteil, ein WLAN-Stick und eine Micro-SD Karte von Frau Bihn erhalten.
 Der Raspberry-Pi soll hierbei das ARP-Signal des Dash-Buttons abfangen und anschließen soll ein Python-Script eine beliebige Ausgabe in einem Google Spreadsheet erzeugen.
 
-## 2. Ausführung:
+## Ausführung:
 
-### 2.1 Dash-Button einrichten
+### Dash-Button einrichten
 
 Damit wir den Dash-Button verwenden und das ARP-Signal auch abfangen können müssen wir ihn
 mit dem Selben Netzwerk wie den Raspberry-Pi Verbinden.
@@ -20,12 +20,12 @@ Dafür mussten wir die Amazon-App für ein Smartphone herunterladen, Smartphone 
 Dash-Button mit Bluethouth Verbinden und Informationen wie Amazon-Acount, WLAN-Daten 
 und was der Dash-Button bestelles soll angeben, wobei wir in unserem Projekt die Bestellfunktion einfach ignorieren, indem wir kein Produkt auswählen.
 
-### 2.2 Raspberry-Pi einrichten
+### Raspberry-Pi einrichten
 
 Um den Raspberry-Pi verwenden zu können haben wir das Betriebssystem Resbian auf ihm Installiert und grundliegende Einstellungen vorgenommen, wie eine WLAN Verbinung aufbauen, ein Passwort festlegen und den Rometezugriff freigeben.
 Des Weiteren haben wir Scapy(ein maniulations Tool für Netzwerke) installiert, um das ARP-Signal abfangen zu können und die Google-Python-Client-API, um über ein Python-Script auf das Google Spreadsheet zugreiffen zu können.
 
-### 2.3 Python-Script
+### Python-Script
 
 Nachdem wir alles eingerichtet haben und somit den größten Teil der Arbeit erledigt haben
 konnten wir mit dem Programmieren anfangen.
