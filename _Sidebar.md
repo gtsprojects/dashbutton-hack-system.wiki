@@ -6,8 +6,6 @@
 
 * [Background Information](https://github.com/gtsprojects/dashbutton-hack-system/wiki/Background-Information)
 * [Amazon Dash-Button](https://github.com/gtsprojects/dashbutton-hack-system/wiki/Amazon-Dash-Button)
-* [Projekt Informationen](https://github.com/gtsprojects/dashbutton-hack-system/wiki/Projekt-Informationen)
-* [Prototype Information](https://github.com/gtsprojects/dashbutton-hack-system/wiki/Prototype-Information)
 
 
 **Soon**
