@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/gtsprojects/dashbutton-hack-system/wiki)
+* [Home](https://github.com/gtsprojects/dashbutton-hack-system/wiki/start)
 
 **Information**
 
