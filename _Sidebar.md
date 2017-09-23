@@ -15,7 +15,7 @@
 * [1 Projekte an der GTS](https://github.com/gtsprojects/dashbutton-hack-system/wiki)
 * 1.1 GTS-Offenbach
 * 2 Projekt
-* [2.1 Prototype 1](https://github.com/gtsprojects/dashbutton-hack-system/wiki/Prototype-1) 
+* [2.1 Prototype 1](https://github.com/gtsprojects/dashbutton-hack-system/wiki#21-prototype-1) 
 * 2.1.1 Ziel
 * 2.1.2 Ergebnis
 * 2.2 Prototype 2
