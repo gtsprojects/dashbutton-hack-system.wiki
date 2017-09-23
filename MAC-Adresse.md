@@ -18,7 +18,5 @@ Zum Beispiel wir haben drei Dash-Button, mit den folgenden Informationen:
 
 ![](http://www.bilder-upload.eu/upload/eb7c2d-1506164053.png)
 
-[Abbildung 1](http://www.bilder-upload.eu/upload/eb7c2d-1506164053.png)
-
 Dann wissen wir wenn der Knopf mit der Adresse 00-17-ab-be-28-1c gedrückt wurde,
 das wir eine zufriedene Bewertung mehr haben.
