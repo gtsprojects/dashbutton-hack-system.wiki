@@ -8,8 +8,6 @@ im gegensatz zum Unicas, wo das Ziel klar definiert ist und das Datenpakte auch 
 
 ![Bild]()
 
-Zum Beispiel
-
 Links:  Unicast   Sender sendet an Empfänger
 
 Rechts: Broadcast Sender sendet an alle
