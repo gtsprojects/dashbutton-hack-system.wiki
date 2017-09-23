@@ -15,4 +15,4 @@ Hier kommt die MAC-Adresse ins Spiel, da wir wissen, dass die MAC-Adresse eindeu
 Dash-Button kennen können wir sie so voneinander unterscheiden.
 
 Zum Beispiel wir haben drei Dash-Button, mit den folgenden Informationen:
-![](https://www.imagebanana.com/s/824/vW5kofFm.html)
+![b](![](https://www.imagebanana.com/s/824/vW5kofFm.html))
