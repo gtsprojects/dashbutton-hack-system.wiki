@@ -23,7 +23,7 @@
 * 2.2.2 Ergebnis
 * [3 Technische Informationen](https://github.com/gtsprojects/dashbutton-hack-system/wiki#3-technische-informationen)
 * [3.1 MAC-Adresse](https://github.com/gtsprojects/dashbutton-hack-system/wiki#31-mac-adresse)
-* [3.2 Broadcast](https://github.com/gtsprojects/dashbutton-hack-system/wiki/Broadcast)
+* [3.2 Broadcast](https://github.com/gtsprojects/dashbutton-hack-system/wiki#32-broadcast)
 * 3.3 ARP-Signal
 * 3.4 Amazon Dash-Button
 * 3.5 Raspberry-Pi
