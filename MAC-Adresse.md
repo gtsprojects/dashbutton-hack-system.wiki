@@ -16,7 +16,7 @@ Dash-Button kennen können wir sie so voneinander unterscheiden.
 
 Zum Beispiel wir haben drei Dash-Button, mit den folgenden Informationen:
 
-![Abbildugn 1](http://www.bilder-upload.eu/upload/eb7c2d-1506164053.png)
+[Abbildugn 1](http://www.bilder-upload.eu/upload/eb7c2d-1506164053.png)
 
 Abbildung 1
 
