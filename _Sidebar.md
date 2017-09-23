@@ -22,7 +22,7 @@
 * 2.2 Prototype 2
 * 2.2.1 Ziel
 * 2.2.2 Ergebnis
-* 3 Technische Informationen
+* 3 [Technische Informationen](https://github.com/gtsprojects/dashbutton-hack-system/wiki/Technische-Informationen)
 * 3.1 MAC-Adresse
 * 3.2 Broadcast
 * 3.3 ARP-Signal
