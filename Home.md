@@ -27,8 +27,8 @@ Um einen Dash-Button einzurichten muss man folgende Schritte befolgen.
 1. WLAN und Bluetooth auf dem Smartphone aktivieren.
 2. Amazon App Öffnen 
 3. Sich mit einem Amazon-Konto anmelden.
-4. Anschließend muss man auf das Menü Symbol klicken und dann Mein Konto Auswählen,
-    wo sie dann unter Dash-Geräte die Option Neues Gerät einrichten auswählen.
+4. Anschließend muss man auf das "Menü" Symbol klicken und dann "Mein Konto" Auswählen,
+    wo sie dann unter "Dash-Geräte" die Option "Neues Gerät einrichten" auswählen.
 5. Anschließend wird man dazu aufgefordert den Dash-Button gedrückt zu halten, bis es blau 
     Aufleuchtet, woraufhin man auf Verbinden drücken soll.
 6. Nachdem die Verbindung mit dem Dash-Button aufgebaut wurden wird man dazu aufgefordert        
