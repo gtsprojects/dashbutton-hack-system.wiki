@@ -22,6 +22,22 @@ Dafür mussten wir die Amazon-App für ein Smartphone herunterladen, und
 den Dash-Button mit Bluetooth Verbinden um Informationen wie Amazon-Acount, WLAN-Daten 
 und was der Dash-Button bestellen soll angeben, wobei wir in unserem Projekt die Bestellfunktion einfach ignorieren, indem wir kein Produkt auswählen.
 
+Um einen Dash-Button einzurichten muss man folgende Schritte befolgen.
+
+1. WLAN und Bluetooth auf dem Smartphone aktivieren.
+2. Amazon App Öffnen 
+3. Sich mit einem Amazon-Konto anmelden.
+4. Anschließend muss man auf das Menü Symbol klicken und dann Mein Konto Auswählen,
+    wo sie dann unter Dash-Geräte die Option Neues Gerät einrichten auswählen.
+5. Anschließend wird man dazu aufgefordert den Dash-Button gedrückt zu halten, bis es blau 
+    Aufleuchtet, woraufhin man auf Verbinden drücken soll.
+6. Nachdem die Verbindung mit dem Dash-Button aufgebaut wurden wird man dazu aufgefordert        
+    die WLAN-Daten einzugeben, damit sich der Dash-Button mit dem WLAN verbinden kann.
+7. Nach dem erfolgreichen einrichten der Verbindung soll man nun ein Produkt auswählen, dass bei
+    Betätigung bestellt werden soll. An diesem Punkt kann man, wenn man kein Produkt bestellen
+    will den Vorgang einfach abbrechen.
+
+
 ### Raspberry-Pi einrichten
 
 Um den Raspberry-Pi verwenden zu können haben wir das Betriebssystem Resbian auf ihm Installiert und grundliegende Einstellungen vorgenommen, wie eine WLAN Verbinung aufbauen, ein Passwort festlegen und den Rometezugriff freigeben.
