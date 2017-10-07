@@ -18,7 +18,7 @@ Der Raspberry-Pi soll hierbei das ARP-Signal des Dash-Buttons abfangen und ansch
 
 Damit wir den Dash-Button verwenden und das ARP-Signal auch abfangen können müssen wir ihn
 mit dem Selben Netzwerk wie den Raspberry-Pi Verbinden.
-Dafür mussten wir die Amazon-App für ein Smartphone herunterladen, Smartphone und 
+Dafür mussten wir die Amazon-App für ein Smartphone herunterladen, und 
 Dash-Button mit Bluethouth Verbinden und Informationen wie Amazon-Acount, WLAN-Daten 
 und was der Dash-Button bestelles soll angeben, wobei wir in unserem Projekt die Bestellfunktion einfach ignorieren, indem wir kein Produkt auswählen.
 
