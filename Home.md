@@ -24,11 +24,13 @@ und was der Dash-Button bestellen soll angeben, wobei wir in unserem Projekt die
 
 Um einen Dash-Button einzurichten muss man folgende Schritte befolgen.
 
+Um einen Dash-Button einzurichten muss man folgende Schritte befolgen.
+
 1. WLAN und Bluetooth auf dem Smartphone aktivieren.
 2. Amazon App Öffnen 
 3. Sich mit einem Amazon-Konto anmelden.
-4. Anschließend muss man auf das "Menü" Symbol klicken und dann "Mein Konto" Auswählen,
-    wo sie dann unter "Dash-Geräte" die Option "Neues Gerät einrichten" auswählen.
+4. Anschließend muss man auf das „Menü“ Symbol klicken und dann „Mein Konto“ Auswählen,
+    wo sie dann unter „Dash-Geräte“ die Option „Neues Gerät einrichten“ auswählen.
 5. Anschließend wird man dazu aufgefordert den Dash-Button gedrückt zu halten, bis es blau 
     Aufleuchtet, woraufhin man auf Verbinden drücken soll.
 6. Nachdem die Verbindung mit dem Dash-Button aufgebaut wurden wird man dazu aufgefordert        
@@ -36,6 +38,7 @@ Um einen Dash-Button einzurichten muss man folgende Schritte befolgen.
 7. Nach dem erfolgreichen einrichten der Verbindung soll man nun ein Produkt auswählen, dass bei
     Betätigung bestellt werden soll. An diesem Punkt kann man, wenn man kein Produkt bestellen
     will den Vorgang einfach abbrechen.
+
 
 
 ### Raspberry-Pi einrichten
