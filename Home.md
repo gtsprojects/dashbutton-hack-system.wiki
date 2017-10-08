@@ -43,6 +43,25 @@ Um einen Dash-Button einzurichten muss man folgende Schritte befolgen.
 Um den Raspberry-Pi verwenden zu können haben wir das Betriebssystem Resbian auf ihm Installiert und grundliegende Einstellungen vorgenommen, wie eine WLAN Verbinung aufbauen, ein Passwort festlegen und den Rometezugriff freigeben.
 Des Weiteren haben wir Scapy(ein maniulations Tool für Netzwerke) installiert, um das ARP-Signal abfangen zu können und die Google-Python-Client-API, um über ein Python-Script auf das Google Spreadsheet zugreiffen zu können.
 
+Um Raspbian zu installieren sind wir folgenden Schritte gefolgt.
+
+1. Als ersten Schritt haben wir Raspbian von der offiziellen Webseite heruntergeladen, die
+   ZIP-Datei entpackt und die IMG-Datei auf eine Micro SD-Karte geschrieben.
+2. Damit wir keinen Bildschirm, Maus, Tastatur oder sonstige Hardware an dem Raspberry-Pi 
+   anschließen müssen, haben wir eine Datei mit dem Namen „ssh“ erstellt, die keine Dateiendung,
+   wie zum Beispiel „.txt“ trägt, und sie dann in die Boot-Partition auf der Micro SD-Karte kopiert.
+   Somit können wir nun über Remotedesktopverbindung mit dem Raspberry-Pi verbinden und ihn
+   von unserem Computer aus bedienen.
+3. Nachdem wir die Micro SD-Karte soweit fertiggestellt haben, fügen wir sie in dem Raspberry-Pi
+   ein, und schließen ihn anschließen an.
+4. Nachdem der Raspberry-Pi alle Vorbereitungen abgeschlossen hat haben wir das Terminal
+   Geöffnet und den Befehl „sudo raspi-config“ eingegeben, woraufhin sich ein
+   Konfigurationsfenster öffnet.
+   In diesem wählen wir als erstes die Option „Expand Filesystem“ aus, die es dem Raspberry-Pi
+   ermöglicht den ganzen Speicher auf der Micro SD-Karte zu verwänden. 
+5. Als letzten Schritt haben wir dann noch unter dem Punkt „Optionen“ und anschließen unter 
+   „Change Locale“ und „Change Timezone“ die Sprache und die Zeit angepasst.
+
 ### Python-Script
 
 Nachdem wir alles eingerichtet haben und somit den größten Teil der Arbeit erledigt haben
