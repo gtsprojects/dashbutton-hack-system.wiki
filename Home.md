@@ -46,6 +46,7 @@ Um einen Dash-Button einzurichten muss man folgende Schritte befolgen.
 Um den Raspberry-Pi verwenden zu können haben wir das Betriebssystem Resbian auf ihm Installiert und grundliegende Einstellungen vorgenommen, wie eine WLAN Verbinung aufbauen, ein Passwort festlegen und den Rometezugriff freigeben.
 Des Weiteren haben wir Scapy(ein maniulations Tool für Netzwerke) installiert, um das ARP-Signal abfangen zu können und die Google-Python-Client-API, um über ein Python-Script auf das Google Spreadsheet zugreiffen zu können.
 
+
 Um Raspbian zu installieren sind wir folgenden Schritte gefolgt.
 
 1. Als ersten Schritt haben wir Raspbian von der offiziellen Webseite heruntergeladen, die
@@ -64,6 +65,49 @@ Um Raspbian zu installieren sind wir folgenden Schritte gefolgt.
    ermöglicht den ganzen Speicher auf der Micro SD-Karte zu verwänden. 
 5. Als letzten Schritt haben wir dann noch unter dem Punkt „Optionen“ und anschließen unter 
    „Change Locale“ und „Change Timezone“ die Sprache und die Zeit angepasst.
+
+Damit das ganze Projekt funktioniert, haben wie den Raspberry-Pi mit dem WLAN verbunden,
+mit dem auch die Dash-Buttons verbunden sind, indem wir wie folgen vorgegangen sind.
+
+
+Nach dem wir „sudo nano /etc/network/interfaces“ in das Terminal eingegeben haben, öffnet sich
+eine Datei, in der wir WLAN-Einstellungen vornehmen können.
+Dies machen wir, indem wir folgende Zeilen zu dieser Datei hinzufügen.
+
+```
+allow-hotplug wlan0
+iface wlan0 inet manual
+wpa-ssid "WLAN-NAME"
+wpa-psk "WLAN-PASSWORT"
+```
+
+Hierbei wird für den „WLAN-NAME“ der SSID des WLANs eingegeben, und für
+„WLAN-PASSWORT“ das Passwort zu unserem WLAN, dabei ist zu beachten, dass die
+Hochkommata um den SSID und Passwort erhalten bleiben.
+Damit das ganze funktioniert, muss man mit den Befehlen „sudo ifdown wlan0“ und 
+„sudo ifup wlan0“ das Netzwerkinterface neustarten.
+
+
+Nun brauchen wir um das Einrichten abzuschließen nur noch Scapy.
+Hierzu müssen wir Virtualenv installieren, und damit ein Virtual Environment erstellen.
+Zusätzlich muss man noch ein paar Abhängigkeiten herunterlanden und selbstverständlich
+das eigentliche Programmpacket „Scpay“ installieren.
+Dafür werden diese Befehle Gebraucht.
+
+```
+sudo pip install virtualenv
+virtualenv scrapyenv
+source scrapyenv/bin/activate
+apt-get update
+apt-get upgrade
+apt-get install libffi-dev
+apt-get install libxml2-dev
+apt-get install libxslt1-dev
+apt-get install libssl-dev
+apt-get install python-dev
+sudo pip install scrapy
+pip -vvvv install --upgrade pyOpenSSL
+```
 
 ### Python-Script
 
